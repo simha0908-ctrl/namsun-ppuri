@@ -60,3 +60,4 @@ footer p { margin: 2px 0; }
 .shots img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block; }
 .shots.n1 img { aspect-ratio: 16 / 10; }
 @media (max-width: 520px) { .shots.n3 { grid-template-columns: 1fr 1fr; } .shots.n3 a:first-child { grid-column: 1 / -1; } }
+.ranks { margin: 6px 0 0; color: var(--muted); font-weight: 500; }

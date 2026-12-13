@@ -28,7 +28,7 @@ function render(m) {
       ${m.host ? `<p class="muted">${esc(m.host)}</p>` : ""}
     </section>` : ""}
 
-    <section><h3>🏆 우승</h3><p class="winner">${m.winner ? esc(m.winner) : TODO}</p></section>
+    <section><h3>🏆 우승</h3><p class="winner">${m.winner ? esc(m.winner) : TODO}</p>${m.ranks ? `<p class="ranks">${m.ranks.map(esc).join("<br>")}</p>` : ""}</section>
 
     ${m.album ? `<section><a class="btn" href="${esc(m.album)}" target="_blank" rel="noopener">사진, 영상 전체 보기</a></section>` : ""}
 
