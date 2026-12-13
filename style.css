@@ -61,3 +61,4 @@ footer p { margin: 2px 0; }
 .shots.n1 img { aspect-ratio: 16 / 10; }
 @media (max-width: 520px) { .shots.n3 { grid-template-columns: 1fr 1fr; } .shots.n3 a:first-child { grid-column: 1 / -1; } }
 .ranks { margin: 6px 0 0; color: var(--muted); font-weight: 500; }
+.shots.n4 { grid-template-columns: 1fr 1fr; }
