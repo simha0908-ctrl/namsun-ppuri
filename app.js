@@ -33,7 +33,6 @@ function render(m) {
     ${m.album ? `<section><a class="btn" href="${esc(m.album)}" target="_blank" rel="noopener">사진, 영상 전체 보기</a></section>` : ""}
 
     ${m.note ? `<p class="thanks">${esc(m.note)}</p>` : ""}
-    <section><h3>한 줄 소감</h3><p>${m.comment ? esc(m.comment) : TODO}</p></section>
   </article>`;
 }
 

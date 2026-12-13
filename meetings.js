@@ -40,7 +40,6 @@ const MEETINGS = [
     ranks: ["🥈 2등 4팀 다인이네", "🥉 3등 1팀 서원이네"],
     note: "이번 모임은 부모님들 모임에서 후원해 주셨습니다. 감사합니다.",
     photoDir: "photos/2026-12/",
-    album: "",
-    comment: ""
+    album: ""
   }
 ];
