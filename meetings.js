@@ -24,7 +24,7 @@ const MEETINGS = [
     host: "사회 상희",
     winner: "",
     note: "이번 모임은 부모님들 모임에서 후원해 주셨습니다. 감사합니다.",
-    photos: [],
+    photos: ["photos/2026-12/01.jpg","photos/2026-12/02.jpg","photos/2026-12/03.jpg","photos/2026-12/04.jpg","photos/2026-12/05.jpg","photos/2026-12/06.jpg","photos/2026-12/07.jpg","photos/2026-12/08.jpg","photos/2026-12/09.jpg","photos/2026-12/10.jpg","photos/2026-12/11.jpg"],
     album: "",
     comment: ""
   }

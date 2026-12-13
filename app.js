@@ -27,7 +27,7 @@ function render(m) {
     <section><h3>🏆 우승</h3><p class="winner">${m.winner ? esc(m.winner) : TODO}</p></section>
 
     <section><h3>사진</h3>
-      ${m.photos.length ? `<div class="photos">${m.photos.map(p => `<img src="${esc(p)}" alt="" loading="lazy">`).join("")}</div>` : `<div class="photo-slot">사진 채울 예정</div>`}
+      ${m.photos.length ? `<div class="photos">${m.photos.map(p => `<a href="${esc(p)}" target="_blank" rel="noopener"><img src="${esc(p)}" alt="" loading="lazy"></a>`).join("")}</div>` : `<div class="photo-slot">사진 채울 예정</div>`}
       ${m.album ? `<a class="btn" href="${esc(m.album)}" target="_blank" rel="noopener">사진, 영상 전체 보기</a>` : ""}
     </section>
 
