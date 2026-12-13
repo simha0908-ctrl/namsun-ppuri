@@ -15,8 +15,12 @@ function render(m) {
       </dl>
     </div>
 
-    <section><h3>한 일</h3>
-      <ol class="timeline">${m.schedule.map(([t, d]) => `<li><b>${esc(t)}</b>${esc(d)}</li>`).join("")}</ol>
+    <section class="story">${m.story.map((st, k) => `
+      <div class="scene">
+        <div class="scene-head"><span class="step">${k + 1}</span><div><span class="when">${esc(st.when)}</span><h3>${esc(st.title)}</h3></div></div>
+        <p>${esc(st.text)}</p>
+        ${st.photos.length ? `<div class="shots n${st.photos.length}">${st.photos.map(f => `<a href="${m.photoDir}${f}.jpg" target="_blank" rel="noopener"><img src="${m.photoDir}${f}.jpg" alt="${esc(st.title)}" loading="lazy"></a>`).join("")}</div>` : ""}
+      </div>`).join("")}
     </section>
 
     ${m.teams && m.teams.length ? `<section><h3>게임 팀</h3>
@@ -26,10 +30,7 @@ function render(m) {
 
     <section><h3>🏆 우승</h3><p class="winner">${m.winner ? esc(m.winner) : TODO}</p></section>
 
-    <section><h3>사진</h3>
-      ${m.photos.length ? `<div class="photos">${m.photos.map(p => `<a href="${esc(p)}" target="_blank" rel="noopener"><img src="${esc(p)}" alt="" loading="lazy"></a>`).join("")}</div>` : `<div class="photo-slot">사진 채울 예정</div>`}
-      ${m.album ? `<a class="btn" href="${esc(m.album)}" target="_blank" rel="noopener">사진, 영상 전체 보기</a>` : ""}
-    </section>
+    ${m.album ? `<section><a class="btn" href="${esc(m.album)}" target="_blank" rel="noopener">사진, 영상 전체 보기</a></section>` : ""}
 
     ${m.note ? `<p class="thanks">${esc(m.note)}</p>` : ""}
     <section><h3>한 줄 소감</h3><p>${m.comment ? esc(m.comment) : TODO}</p></section>
